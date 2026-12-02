@@ -6,8 +6,8 @@
 # Source 1: https://raw.githubusercontent.com/zirawell/R-Store/refs/heads/main/Rule/Surge/Adblock/All/allAdBlock.sgmodule
 # Source 2: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
 # Source 3: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list
-# Last Updated: 2026-12-01 07:04:29 UTC
-# Rule Count: 39264
+# Last Updated: 2026-12-02 13:58:27 UTC
+# Rule Count: 39263
 # URL Rewrite Count: 654
 # MITM Host Count: 480
 
@@ -33987,7 +33987,6 @@ DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com,REJECT
 DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com,REJECT
 DOMAIN-SUFFIX,p3-be-pack-sign.pglstatp-toutiao.com,REJECT
 DOMAIN-SUFFIX,p3-lm.adkwai.com,REJECT
-DOMAIN-SUFFIX,p3-tt.byteimg.com,REJECT
 DOMAIN-SUFFIX,p3p.sogou.com,REJECT
 DOMAIN-SUFFIX,p3tt.com,REJECT
 DOMAIN-SUFFIX,p4-be-pack-sign.pglstatp-toutiao.com,REJECT
