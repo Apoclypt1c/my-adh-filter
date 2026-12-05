@@ -1,6 +1,6 @@
 # Title: Clash All AdBlocker Ruleset
 # Authors: zirawell, VirgilClyne
-# Last Updated: 2026-12-04 23:24:29 (UTC)
+# Last Updated: 2026-12-05 22:44:39 (UTC)
 # Total Rules: 1493
 payload:
   - "DOMAIN,a.cpic.com.cn"
