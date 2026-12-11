@@ -6,8 +6,8 @@
 # Source 1: https://raw.githubusercontent.com/zirawell/R-Store/refs/heads/main/Rule/Surge/Adblock/All/allAdBlock.sgmodule
 # Source 2: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
 # Source 3: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list
-# Last Updated: 2026-12-09 01:56:52 UTC
-# Rule Count: 39263
+# Last Updated: 2026-12-11 08:07:05 UTC
+# Rule Count: 39261
 # URL Rewrite Count: 654
 # MITM Host Count: 480
 
@@ -2555,8 +2555,6 @@ DOMAIN,ambra.com,REJECT
 DOMAIN,ambulanciaslazaro.com,REJECT
 DOMAIN,amcdn.vn,REJECT
 DOMAIN,amcpusvcit.com,REJECT
-DOMAIN,amdc-sibling.alipay.com.cn,REJECT
-DOMAIN,amdc.alipay.com,REJECT
 DOMAIN,amdc.m.youku.com,REJECT
 DOMAIN,amdcopen.m.taobao.com,REJECT
 DOMAIN,amertazy.com,REJECT
