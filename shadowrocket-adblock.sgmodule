@@ -6,8 +6,8 @@
 # Source 1: https://raw.githubusercontent.com/zirawell/R-Store/refs/heads/main/Rule/Surge/Adblock/All/allAdBlock.sgmodule
 # Source 2: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
 # Source 3: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list
-# Last Updated: 2026-12-11 08:07:05 UTC
-# Rule Count: 39261
+# Last Updated: 2026-12-12 08:16:59 UTC
+# Rule Count: 39262
 # URL Rewrite Count: 654
 # MITM Host Count: 480
 
@@ -18824,6 +18824,7 @@ DOMAIN,sociomantic.com,REJECT
 DOMAIN,socketviking.net,REJECT
 DOMAIN,socsi.in,REJECT
 DOMAIN,sodahead.com,REJECT
+DOMAIN,sodefaultwordapi.paas.cmbchina.com,REJECT
 DOMAIN,sodoit.com,REJECT
 DOMAIN,sodud.com,REJECT
 DOMAIN,soejklzlwnj.com,REJECT
