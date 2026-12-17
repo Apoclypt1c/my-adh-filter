@@ -6,9 +6,9 @@
 # Source 1: https://raw.githubusercontent.com/zirawell/R-Store/refs/heads/main/Rule/Surge/Adblock/All/allAdBlock.sgmodule
 # Source 2: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
 # Source 3: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list
-# Last Updated: 2026-12-16 07:43:34 UTC
+# Last Updated: 2026-12-17 20:39:12 UTC
 # Rule Count: 39262
-# URL Rewrite Count: 654
+# URL Rewrite Count: 655
 # MITM Host Count: 480
 
 [Rule]
@@ -39403,6 +39403,7 @@ IP-CIDR6,2402:db40:5100:1011::5/128,REJECT,no-resolve
 ^https?:\/\/api-cfg\.wtzw\.com\/v\d\/(?>splash|adv) - reject
 ^https?:\/\/api-global\.soulapp\.me\/app\/open\/get - reject
 ^https?:\/\/api-hyper\.walmartmobile\.cn\/search\/ad\/all - reject
+^https?:\/\/api-hyper\.walmartmobile\.cn\/social-web\/app\/upgrade\/get - reject
 ^https?:\/\/api-marketing\.zhinengxiyifang\.cn\/api\/v\d\/cloudcode\/wechat\/bid - reject
 ^https?:\/\/api-new\.app\.acfun\.cn\/rest\/app\/flash\/screen\/ - reject
 ^https?:\/\/api-one-wscn\.awtmt\.com\/apiv\d\/advertising\/ - reject
