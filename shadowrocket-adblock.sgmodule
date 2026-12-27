@@ -6,8 +6,8 @@
 # Source 1: https://raw.githubusercontent.com/zirawell/R-Store/refs/heads/main/Rule/Surge/Adblock/All/allAdBlock.sgmodule
 # Source 2: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
 # Source 3: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list
-# Last Updated: 2026-12-25 21:23:25 UTC
-# Rule Count: 39262
+# Last Updated: 2026-12-27 20:48:19 UTC
+# Rule Count: 39276
 # URL Rewrite Count: 655
 # MITM Host Count: 481
 
@@ -25605,6 +25605,7 @@ DOMAIN-SUFFIX,ad.mobile.youku.com,REJECT
 DOMAIN-SUFFIX,ad.molitv.cn,REJECT
 DOMAIN-SUFFIX,ad.muyang888.top,REJECT
 DOMAIN-SUFFIX,ad.naver.com,REJECT
+DOMAIN-SUFFIX,ad.nbxskeji.com,REJECT
 DOMAIN-SUFFIX,ad.netmedia.hu,REJECT
 DOMAIN-SUFFIX,ad.netowl.jp,REJECT
 DOMAIN-SUFFIX,ad.newegg.com,REJECT
@@ -27572,6 +27573,7 @@ DOMAIN-SUFFIX,c.dzytjqcc.com,REJECT
 DOMAIN-SUFFIX,c.etoolads.cn,REJECT
 DOMAIN-SUFFIX,c.evidon.com,REJECT
 DOMAIN-SUFFIX,c.f1zd.com,REJECT
+DOMAIN-SUFFIX,c.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,c.gj.qq.com,REJECT
 DOMAIN-SUFFIX,c.gzsanxiaomingshi.cn,REJECT
 DOMAIN-SUFFIX,c.iogous.com,REJECT
@@ -27636,6 +27638,7 @@ DOMAIN-SUFFIX,c1wx.lianwangtech.com,REJECT
 DOMAIN-SUFFIX,c2.58toto.net,REJECT
 DOMAIN-SUFFIX,c2.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,c26e9ccd4e063b.com,REJECT
+DOMAIN-SUFFIX,c3.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,c3.gostats.cn,REJECT
 DOMAIN-SUFFIX,c6.friok.com,REJECT
 DOMAIN-SUFFIX,c6.lnymd.com,REJECT
@@ -34909,6 +34912,7 @@ DOMAIN-SUFFIX,report.dxunion.cn,REJECT
 DOMAIN-SUFFIX,report.huatuo.qq.com,REJECT
 DOMAIN-SUFFIX,report.qcloud.com,REJECT
 DOMAIN-SUFFIX,report.qq.com,REJECT
+DOMAIN-SUFFIX,report.shunchangzhixing.com,REJECT
 DOMAIN-SUFFIX,report.tencentmusic.com,REJECT
 DOMAIN-SUFFIX,report.tv.kohesport.qq.com,REJECT
 DOMAIN-SUFFIX,report.vip.qq.com,REJECT
@@ -35353,6 +35357,7 @@ DOMAIN-SUFFIX,sdhfbvd.com,REJECT
 DOMAIN-SUFFIX,sdhzstone.net,REJECT
 DOMAIN-SUFFIX,sdjjr.com,REJECT
 DOMAIN-SUFFIX,sdk-ab-config.qquanquan.com,REJECT
+DOMAIN-SUFFIX,sdk-adx.shanghailingye.cn,REJECT
 DOMAIN-SUFFIX,sdk-cache.video.ptqy.gitv.tv,REJECT
 DOMAIN-SUFFIX,sdk-track.66mobi.com,REJECT
 DOMAIN-SUFFIX,sdk.1rtb.net,REJECT
@@ -35384,6 +35389,7 @@ DOMAIN-SUFFIX,sdkconfig.play.aiseet.atianqi.com,REJECT
 DOMAIN-SUFFIX,sdkconfig.video.qq.com,REJECT
 DOMAIN-SUFFIX,sdkdm.com,REJECT
 DOMAIN-SUFFIX,sdkfjxjertertry.com,REJECT
+DOMAIN-SUFFIX,sdkg.fancyapi.com,REJECT
 DOMAIN-SUFFIX,sdkinit.taobao.com,REJECT
 DOMAIN-SUFFIX,sdklog.cmgame.com,REJECT
 DOMAIN-SUFFIX,sdklog.uu.cc,REJECT
@@ -35460,6 +35466,7 @@ DOMAIN-SUFFIX,sexagogal.site,REJECT
 DOMAIN-SUFFIX,sezvc.com,REJECT
 DOMAIN-SUFFIX,sf16-static.i18n-pglstatp.com,REJECT
 DOMAIN-SUFFIX,sf3-fe-tos.pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,sf6-fe-tos.pglstatp-toutiao.com,REJECT
 DOMAIN-SUFFIX,sfanf.com,REJECT
 DOMAIN-SUFFIX,sfloushi.com,REJECT
 DOMAIN-SUFFIX,sfxl.com.cn,REJECT
@@ -36010,6 +36017,7 @@ DOMAIN-SUFFIX,static.alimama.com,REJECT
 DOMAIN-SUFFIX,static.app.m.letv.com,REJECT
 DOMAIN-SUFFIX,static.danmu.baofeng.com,REJECT
 DOMAIN-SUFFIX,static.duoshuo.com,REJECT
+DOMAIN-SUFFIX,static.fancyapi.com,REJECT
 DOMAIN-SUFFIX,static.flv.uuzuonline.com,REJECT
 DOMAIN-SUFFIX,static.g.iqiyi.com,REJECT
 DOMAIN-SUFFIX,static.g.ppstream.com,REJECT
@@ -36625,6 +36633,7 @@ DOMAIN-SUFFIX,tkweb.baidu.com,REJECT
 DOMAIN-SUFFIX,tl875f.cn,REJECT
 DOMAIN-SUFFIX,tlp5.mimale.com,REJECT
 DOMAIN-SUFFIX,tm-offers.gamingadult.com,REJECT
+DOMAIN-SUFFIX,tm.sigmob.cn,REJECT
 DOMAIN-SUFFIX,tmcs.net,REJECT
 DOMAIN-SUFFIX,tmead.y.qq.com,REJECT
 DOMAIN-SUFFIX,tmeadcomm.y.qq.com,REJECT
@@ -36920,6 +36929,7 @@ DOMAIN-SUFFIX,tsdlp.com,REJECT
 DOMAIN-SUFFIX,tsgyg.cn,REJECT
 DOMAIN-SUFFIX,tsjdgzm.m.3dllc.cc,REJECT
 DOMAIN-SUFFIX,tsrc8.com,REJECT
+DOMAIN-SUFFIX,tstatic.66mobi.com,REJECT
 DOMAIN-SUFFIX,tsyndolls.com,REJECT
 DOMAIN-SUFFIX,tt.biquge.la,REJECT
 DOMAIN-SUFFIX,tt123.eastday.com,REJECT
@@ -37145,6 +37155,7 @@ DOMAIN-SUFFIX,ulajilala.com,REJECT
 DOMAIN-SUFFIX,ulic.baidu.com,REJECT
 DOMAIN-SUFFIX,ulink.cc,REJECT
 DOMAIN-SUFFIX,ulog-sdk.gifshow.com,REJECT
+DOMAIN-SUFFIX,ulog-sdk.ksapisrv.com,REJECT
 DOMAIN-SUFFIX,ulog.imap.baidu.com,REJECT
 DOMAIN-SUFFIX,ulogjs.gifshow.com,REJECT
 DOMAIN-SUFFIX,ulogs.umeng.com,REJECT
@@ -37191,6 +37202,7 @@ DOMAIN-SUFFIX,union.baidustatic.guannin.com,REJECT
 DOMAIN-SUFFIX,union.china.com.cn,REJECT
 DOMAIN-SUFFIX,union.dbba.cn,REJECT
 DOMAIN-SUFFIX,union.discuz.qq.com,REJECT
+DOMAIN-SUFFIX,union.eff.qq.com,REJECT
 DOMAIN-SUFFIX,union.maccms.com,REJECT
 DOMAIN-SUFFIX,union.mi.com,REJECT
 DOMAIN-SUFFIX,union.mop.com,REJECT
@@ -37336,6 +37348,7 @@ DOMAIN-SUFFIX,v.110route.cn,REJECT
 DOMAIN-SUFFIX,v.adintl.cn,REJECT
 DOMAIN-SUFFIX,v.adx.hubcloud.com.cn,REJECT
 DOMAIN-SUFFIX,v.emedia.cn,REJECT
+DOMAIN-SUFFIX,v.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,v.irs01.com,REJECT
 DOMAIN-SUFFIX,v.rmbn.net,REJECT
 DOMAIN-SUFFIX,v.shopify.com,REJECT
@@ -37363,6 +37376,7 @@ DOMAIN-SUFFIX,v2mi.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,v3-ad.video.yximgs.com,REJECT
 DOMAIN-SUFFIX,v3.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,v3iy0h.cn,REJECT
+DOMAIN-SUFFIX,v3mi.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,v44i.cn,REJECT
 DOMAIN-SUFFIX,v4dwkcv.com,REJECT
 DOMAIN-SUFFIX,v66v66.com,REJECT
