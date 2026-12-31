@@ -6,8 +6,8 @@
 # Source 1: https://raw.githubusercontent.com/zirawell/R-Store/refs/heads/main/Rule/Surge/Adblock/All/allAdBlock.sgmodule
 # Source 2: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge.list
 # Source 3: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/release/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list
-# Last Updated: 2026-12-29 00:40:54 UTC
-# Rule Count: 39293
+# Last Updated: 2026-12-31 21:59:05 UTC
+# Rule Count: 39306
 # URL Rewrite Count: 655
 # MITM Host Count: 481
 
@@ -27352,6 +27352,7 @@ DOMAIN-SUFFIX,bjqftcty.com,REJECT
 DOMAIN-SUFFIX,bjs.9669.cn,REJECT
 DOMAIN-SUFFIX,bjtengda.cn,REJECT
 DOMAIN-SUFFIX,bjtrld.com,REJECT
+DOMAIN-SUFFIX,bjuser.jpush.cn,REJECT
 DOMAIN-SUFFIX,bjvvqu.cn,REJECT
 DOMAIN-SUFFIX,bjwwfx001.org.cn,REJECT
 DOMAIN-SUFFIX,bjxiaohua.com,REJECT
@@ -27841,6 +27842,8 @@ DOMAIN-SUFFIX,cdyqc.com,REJECT
 DOMAIN-SUFFIX,cdzimeijia.com,REJECT
 DOMAIN-SUFFIX,ce.lijit.com,REJECT
 DOMAIN-SUFFIX,ce0dc8aa55.com,REJECT
+DOMAIN-SUFFIX,ce3e75d5-ipv6.jpush.cn,REJECT
+DOMAIN-SUFFIX,ce3e75d5.jpush.cn,REJECT
 DOMAIN-SUFFIX,cebadu.com,REJECT
 DOMAIN-SUFFIX,ced.sascdn.com,REJECT
 DOMAIN-SUFFIX,cee1.iteye.com,REJECT
@@ -28251,6 +28254,7 @@ DOMAIN-SUFFIX,config.baofeng.net,REJECT
 DOMAIN-SUFFIX,config.chsmarttv.com,REJECT
 DOMAIN-SUFFIX,config.inmobi.com,REJECT
 DOMAIN-SUFFIX,config.ioam.de,REJECT
+DOMAIN-SUFFIX,config.jpush.cn,REJECT
 DOMAIN-SUFFIX,config.kuyun.com,REJECT
 DOMAIN-SUFFIX,config.push.sogou.com,REJECT
 DOMAIN-SUFFIX,config.unityads.unity3d.com,REJECT
@@ -31142,6 +31146,7 @@ DOMAIN-SUFFIX,im-x.jd.com,REJECT
 DOMAIN-SUFFIX,im.aol.de,REJECT
 DOMAIN-SUFFIX,im.ov.yahoo.co.jp,REJECT
 DOMAIN-SUFFIX,im1.56zzw.com,REJECT
+DOMAIN-SUFFIX,im64.jpush.cn,REJECT
 DOMAIN-SUFFIX,ima3vpaid.appspot.com,REJECT
 DOMAIN-SUFFIX,imads.rediff.com,REJECT
 DOMAIN-SUFFIX,image-ad.sm.cn,REJECT
@@ -35150,6 +35155,7 @@ DOMAIN-SUFFIX,s.haiyunx.com,REJECT
 DOMAIN-SUFFIX,s.img.mix.sina.com.cn,REJECT
 DOMAIN-SUFFIX,s.jandan.com,REJECT
 DOMAIN-SUFFIX,s.jlminte.com,REJECT
+DOMAIN-SUFFIX,s.jpush.cn,REJECT
 DOMAIN-SUFFIX,s.jzkelida.com,REJECT
 DOMAIN-SUFFIX,s.khgj.cn,REJECT
 DOMAIN-SUFFIX,s.l8l9.com,REJECT
@@ -35621,6 +35627,7 @@ DOMAIN-SUFFIX,singthouthappi.info,REJECT
 DOMAIN-SUFFIX,sino-seve.com,REJECT
 DOMAIN-SUFFIX,sionsrathet.info,REJECT
 DOMAIN-SUFFIX,siqwqjza.m.yikanxiaoshuo.net,REJECT
+DOMAIN-SUFFIX,sis-ipv6.jpush.cn,REJECT
 DOMAIN-SUFFIX,sis.jpush.io,REJECT
 DOMAIN-SUFFIX,sisewepod.com,REJECT
 DOMAIN-SUFFIX,sisterncoalitical.info,REJECT
@@ -35927,6 +35934,8 @@ DOMAIN-SUFFIX,ssl.google-analytics.com,REJECT
 DOMAIN-SUFFIX,ssl.hyhzy.cn,REJECT
 DOMAIN-SUFFIX,ssmuse1314.cn,REJECT
 DOMAIN-SUFFIX,ssorsophicla.info,REJECT
+DOMAIN-SUFFIX,ssp-sdk-api.jiguang.cn,REJECT
+DOMAIN-SUFFIX,ssp-sdk-status.jiguang.cn,REJECT
 DOMAIN-SUFFIX,ssp.08160.cn,REJECT
 DOMAIN-SUFFIX,ssp.1rtb.com,REJECT
 DOMAIN-SUFFIX,ssp.4hw.com.cn,REJECT
@@ -36061,6 +36070,7 @@ DOMAIN-SUFFIX,statistic.takungpao.com,REJECT
 DOMAIN-SUFFIX,statistics.crowdynews.com,REJECT
 DOMAIN-SUFFIX,statistics.raiffeisen.ch,REJECT
 DOMAIN-SUFFIX,statisticsv2.yinyuetai.com,REJECT
+DOMAIN-SUFFIX,stats-ipv6.jpush.cn,REJECT
 DOMAIN-SUFFIX,stats.articlesbase.com,REJECT
 DOMAIN-SUFFIX,stats.autohome.com.cn,REJECT
 DOMAIN-SUFFIX,stats.avg.com,REJECT
@@ -36091,6 +36101,7 @@ DOMAIN-SUFFIX,stats.harpercollins.com,REJECT
 DOMAIN-SUFFIX,stats.highwire.com,REJECT
 DOMAIN-SUFFIX,stats.hosting24.com,REJECT
 DOMAIN-SUFFIX,stats.ibtimes.co.uk,REJECT
+DOMAIN-SUFFIX,stats.jpush.cn,REJECT
 DOMAIN-SUFFIX,stats.mokeedev.com,REJECT
 DOMAIN-SUFFIX,stats.nimiq-network.com,REJECT
 DOMAIN-SUFFIX,stats.nymag.com,REJECT
@@ -36943,6 +36954,7 @@ DOMAIN-SUFFIX,ts.rtl.de,REJECT
 DOMAIN-SUFFIX,tsandycateup.com,REJECT
 DOMAIN-SUFFIX,tsdlp.com,REJECT
 DOMAIN-SUFFIX,tsgyg.cn,REJECT
+DOMAIN-SUFFIX,tsis.jpush.cn,REJECT
 DOMAIN-SUFFIX,tsjdgzm.m.3dllc.cc,REJECT
 DOMAIN-SUFFIX,tsrc8.com,REJECT
 DOMAIN-SUFFIX,tstatic.66mobi.com,REJECT
@@ -37308,6 +37320,7 @@ DOMAIN-SUFFIX,uscpn0c485wn.com,REJECT
 DOMAIN-SUFFIX,usebutton.com,REJECT
 DOMAIN-SUFFIX,useg.nextdigital.com.hk,REJECT
 DOMAIN-SUFFIX,usejj.wangkl.com,REJECT
+DOMAIN-SUFFIX,user.jpush.cn,REJECT
 DOMAIN-SUFFIX,user1.game.qq.com,REJECT
 DOMAIN-SUFFIX,usercollection.chinadaily.com.cn,REJECT
 DOMAIN-SUFFIX,userfly.com,REJECT
